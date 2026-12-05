@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Reski Agustina</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #EAF6FF;
+            color: #52647A;
+        }
+        nav {
+            background: white;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        nav h2 { color: #8ABDE6; }
+        nav a {
+            text-decoration: none;
+            color: #52647A;
+            margin-left: 20px;
+        }
+        nav a:hover { color: #E994B2; }
+        h1 {
+            text-align: center;
+            color: #E994B2;
+            margin: 45px 0 30px;
+        }
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+            padding: 20px;
+        }
+        .card {
+            background: white;
+            width: 280px;
+            padding: 15px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 4px 12px #BDE0FE;
+        }
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        .card h2 { color: #8ABDE6; margin: 12px; }
+        footer {
+            background: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <h2>RESKI.</h2>
+    <div>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="galeri.html">Gallery</a>
+        <a href="kontak.html">Contact</a>
+    </div>
+</nav>
+
+<h1>My Memories</h1>
+
+<div class="gallery">
+    <div class="card">
+        <img src="sd.jpeg" alt="Foto masa SD">
+        <h2>Elementary School</h2>
+        <p>Kenangan masa sekolah dasar.</p>
+    </div>
+
+    <div class="card">
+        <img src="smp.jpeg" alt="Foto masa SMP">
+        <h2>Junior High School</h2>
+        <p>Kenangan masa sekolah menengah pertama.</p>
+    </div>
+
+    <div class="card">
+        <img src="sma.jpeg" alt="Foto masa SMA">
+        <h2>Senior High School</h2>
+        <p>Kenangan masa sekolah menengah atas.</p>
+    </div>
+</div>
+
+<footer>© 2026 Reski Agustina</footer>
+
+</body>
+</html>
